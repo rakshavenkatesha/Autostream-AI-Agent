@@ -1,0 +1,60 @@
+{
+  "company": {
+    "name": "AutoStream",
+    "description": "Automated video editing tools for content creators",
+    "website": "https://autostream.com"
+  },
+  "pricing_plans": [
+    {
+      "name": "Basic Plan",
+      "price": "$29/month",
+      "features": [
+        "10 videos/month",
+        "720p resolution",
+        "Basic editing templates",
+        "Email support"
+      ],
+      "best_for": "Casual creators"
+    },
+    {
+      "name": "Pro Plan",
+      "price": "$79/month",
+      "features": [
+        "Unlimited videos",
+        "4K resolution",
+        "AI captions",
+        "Advanced editing tools",
+        "24/7 priority support",
+        "Custom branding"
+      ],
+      "best_for": "Professional creators and agencies"
+    }
+  ],
+  "policies": {
+    "refund_policy": "No refunds after 7 days. Full refund available within 7 days of purchase.",
+    "support": {
+      "basic_plan": "Email support during business hours",
+      "pro_plan": "24/7 priority support via email and chat"
+    },
+    "free_trial": "14-day free trial available for all plans",
+    "cancellation": "Cancel anytime, no hidden fees"
+  },
+  "faqs": [
+    {
+      "question": "Can I switch between plans?",
+      "answer": "Yes, you can upgrade or downgrade your plan at any time. Changes take effect on your next billing cycle."
+    },
+    {
+      "question": "What video formats are supported?",
+      "answer": "We support MP4, MOV, AVI, WMV, and WebM formats."
+    },
+    {
+      "question": "Is there a limit on video length?",
+      "answer": "No length limit on videos. You can edit videos of any duration."
+    },
+    {
+      "question": "Can I export my videos?",
+      "answer": "Yes, you can export in various resolutions and formats. Pro plan supports 4K export."
+    }
+  ]
+}
